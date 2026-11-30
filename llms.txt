@@ -10,6 +10,7 @@ Thargelion AB is based in Farsta, Sweden.
 - [Quilt4Net](https://quilt4.com/): Developer analytics and operations - remote feature toggles, configuration, log and monitoring views, deployment tracking, and Atlas MongoDB integration; integrate via REST or SignalR with ready-made .NET NuGet packages.
 - [Depend](https://community.chocolatey.org/packages/depend): A Chocolatey tool that visualizes dependencies between git repos, projects, and assemblies in complex multi-repo environments.
 - [Neurolito](https://neurolito.com/): An offloaded AI cluster that processes prompts from a queue at scale; attach your own self-hosted LLM agents or run the built-in Ollama agents.
+- [Neurolita](https://neurolita.com/): A self-hosted platform for software teams - git, build and AI agents, logging, MongoDB, a container registry and a NuGet feed, all managed from one portal.
 - [Skilden](http://skilden.com/): Build your own skill tree and track your progress; cluster across people to profile the skills of an entire company.
 - Graphtern: Plot alternatives on a ternary graph, where three weighted dimensions meet in a single triangle; mark your own position and see which alternative lands closest to you.
 
@@ -25,6 +26,7 @@ Descriptions, package lists, documentation and dependency graphs for all compone
 - [Ternativa](https://ternativa.se/) - administrative help for companies
 - [Husiki](https://husiki.se/) - makers of SpartaBok, local bookkeeping software for small businesses
 - [Jordvargen](https://jordvargen.se/) - Jordvargen AB
+- [FortDocs](https://fortdocs.app/) - FortDocs AB, archiving of social media and websites
 
 ## Contact
 - Email: support@thargelion.se
